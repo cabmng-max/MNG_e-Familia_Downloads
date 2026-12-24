@@ -1,0 +1,20 @@
+{
+    "version":  "V1.97",
+    "files":  [
+                  {
+                      "sha256":  "c21762842742443ce3d51bee7a5c3a9658a80a45d05726f0ee68f3a24473ed95",
+                      "name":  "MNG_eFamilia_Setup_V1.97.exe",
+                      "size":  40435322
+                  },
+                  {
+                      "sha256":  "c21762842742443ce3d51bee7a5c3a9658a80a45d05726f0ee68f3a24473ed95",
+                      "name":  "MNG_eFamilia_MAJ_V1.97.exe",
+                      "size":  40435322
+                  },
+                  {
+                      "sha256":  "b926e6a22a75b7896f202da5930fdaf5d4b0b5b025298fad6e455b0587f891cb",
+                      "name":  "MNG_e-Familia_V1.97.zip",
+                      "size":  31032823
+                  }
+              ]
+}
